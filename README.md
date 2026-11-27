@@ -84,6 +84,6 @@ Use emoji shortcodes to enhance text: :+1: :tada: :smile:
 
 [Back to top](#TOP)
 
-## Collaborator 1
-## Shin Thant Aung(Harry)
-## 682115507
+## Collaborators
+- Shin Thant Aung (Harry) — 682115507
+- Win Myat Thein — 682115510
